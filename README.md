@@ -7,7 +7,7 @@
 <strong>A curated collection of research on <em>self-evolving agents</em>, advancing reliable AI self-improvement.</strong><br>
 
 <p align="center">
-  <a href="#paper-catalog"><img alt="Papers" src="https://img.shields.io/badge/papers-549-6C5CE7?style=flat-square"></a>
+  <a href="#paper-catalog"><img alt="Works" src="https://img.shields.io/badge/works-564-6C5CE7?style=flat-square"></a>
   <!--
   <a href="https://arxiv.org/abs/XXXX.XXXXX"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b?style=flat-square&logo=arxiv&logoColor=white"></a>
   <a href="https://huggingface.co/papers/"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=black"></a>
@@ -33,11 +33,12 @@
 
 ## 🔥 What's New
 
+- **December 1, 2026** — Added **15 selected works from September–November 2026** on reliable self-improvement, evaluation, safety, and AI R&D acceleration. The catalog now contains **564 works**; these additions precede the next manuscript revision.
 - **September 11, 2026** — The survey is now available on **[Preprints.org](https://www.preprints.org/manuscript/202609.0913)**.
 - **August 11–12, 2026** — We announced the survey on **[Xiaohongshu](http://xhslink.cn/o/atfKcaQL3C)** (August 11) and **[X](https://x.com/TencentHunyuan/status/2087444616832594022?s=20)** (August 12).
 - **August 10, 2026** — We posted the survey on **[OpenReview](https://openreview.net/forum?id=CGO1hDTHNe)**.
 
-> 🤝 Contributions are welcome: correct a manuscript-used record, or add the paper to the manuscript before proposing it here.
+> 🤝 Contributions are welcome: correct an existing record or propose a directly relevant, well-supported work with primary-source links. See [CONTRIBUTING.md](CONTRIBUTING.md) for the selection criteria.
 
 > ✉️ **Contact:** wkqscut@gmail.com, wenjinhou@zju.edu.cn, yanyuchen@zju.edu.cn, hehefan@zju.edu.cn
 
@@ -83,9 +84,9 @@ Each transition is classified by the **deepest evolution target whose active sem
 | Level | Deepest active evolution target | Characteristic failure | Works |
 | --- | --- | --- | ---: |
 | [![L0-Output](https://img.shields.io/badge/L0-Output-57B36F?style=flat-square)](#l0-output-level-self-evolution) | Current output or task-local trajectory | Self-confirmation | 42 |
-| [![L1-Model](https://img.shields.io/badge/L1-Model-00A8BD?style=flat-square)](#l1-model-level-self-evolution) | Trainable model or policy state | Model collapse | 137 |
-| [![L2-Scaffold](https://img.shields.io/badge/L2-Scaffold-2496E8?style=flat-square)](#l2-scaffold-level-self-evolution) | Scaffold | Scaffold overfitting | 257 |
-| [![L3-Improver](https://img.shields.io/badge/L3-Improver-7782DA?style=flat-square)](#l3-improver-level-self-evolution) | Improver | Metric capture | 21 |
+| [![L1-Model](https://img.shields.io/badge/L1-Model-00A8BD?style=flat-square)](#l1-model-level-self-evolution) | Trainable model or policy state | Model collapse | 138 |
+| [![L2-Scaffold](https://img.shields.io/badge/L2-Scaffold-2496E8?style=flat-square)](#l2-scaffold-level-self-evolution) | Scaffold | Scaffold overfitting | 258 |
+| [![L3-Improver](https://img.shields.io/badge/L3-Improver-7782DA?style=flat-square)](#l3-improver-level-self-evolution) | Improver | Metric capture | 23 |
 | [![L4-Criterion](https://img.shields.io/badge/L4-Criterion-C65D97?style=flat-square)](#l4-criterion-level-self-evolution) | Criterion | Criterion drift | 30 |
 
 L0 is task-local; L1–L4 require a retained change that affects later independent tasks or future updates. The levels describe how far a change reaches, not how capable or reliable the system is.
@@ -106,8 +107,12 @@ Across all levels, reliable self-evolution depends on whether evaluation and ove
 <em><b>Figure 2.</b> What the companion survey covers. Part I frames self-evolution and RSI, Part II maps methods from L0 to L4 by evolution depth, and Part III analyses reliability and open problems.</em>
 </div>
 
-This repository is the static companion list for the survey. The complete
-L0–L4 taxonomy and all 549 manuscript-used papers are presented below.
+This repository is a living companion to the survey, organized by its L0–L4
+taxonomy and reliability framework. The catalog contains the original **549
+manuscript-used works** and **15 subsequent additions**. Catalog updates may
+precede manuscript revisions; the additions are not yet included in the current
+survey PDF. Papers labeled `arXiv` are preprints; official research reports are
+identified by their publishing organization.
 
 <div id="contents"></div>
 
@@ -115,16 +120,16 @@ L0–L4 taxonomy and all 549 manuscript-used papers are presented below.
 
 <div id="toc"></div>
 <details open>
-<summary><strong>Browse 549 works by self-evolution level</strong></summary>
+<summary><strong>Browse 564 works by self-evolution level</strong></summary>
 
-- [📚 Surveys and Positioning](#surveys-and-positioning) `24`
+- [📚 Surveys and Positioning](#surveys-and-positioning) `29`
 - [✍️ L0: Output-Level Self-Evolution](#l0-output-level-self-evolution) `42`
-- [🧠 L1: Model-Level Self-Evolution](#l1-model-level-self-evolution) `137`
-- [🧰 L2: Scaffold-Level Self-Evolution](#l2-scaffold-level-self-evolution) `257`
-- [🔁 L3: Improver-Level Self-Evolution](#l3-improver-level-self-evolution) `21`
+- [🧠 L1: Model-Level Self-Evolution](#l1-model-level-self-evolution) `138`
+- [🧰 L2: Scaffold-Level Self-Evolution](#l2-scaffold-level-self-evolution) `258`
+- [🔁 L3: Improver-Level Self-Evolution](#l3-improver-level-self-evolution) `23`
 - [🎯 L4: Criterion-Level Self-Evolution](#l4-criterion-level-self-evolution) `30`
-- [🛡️ Cross-Level Reliability: Evidence, Acceptance, and Control](#cross-level-reliability-evidence-acceptance-and-control) `8`
-- [🚀 Open Problems and Outlook](#open-problems-and-outlook) `30`
+- [🛡️ Cross-Level Reliability: Evidence, Acceptance, and Control](#cross-level-reliability-evidence-acceptance-and-control) `12`
+- [🚀 Open Problems and Outlook](#open-problems-and-outlook) `32`
 - [⚖️ License](#license)
 
 </details>
@@ -135,14 +140,19 @@ L0–L4 taxonomy and all 549 manuscript-used papers are presented below.
 
 ## 📚 Surveys and Positioning <sub><a href="#toc">↑ contents</a></sub>
 
-> Surveys and adjacent literature used to position the field; these works are not assigned an L0-L4 self-evolution level.
+> Surveys, positioning papers, and official research reports; these works are not assigned an L0-L4 self-evolution level. Reports on AI R&D acceleration provide context, rather than establishing autonomous RSI.
 
-**↪️ Jump to:** [Field Positioning and Related Surveys (24)](#surveys.positioning)
+**↪️ Jump to:** [Field Positioning and Related Surveys (29)](#surveys.positioning)
 
 <div id="surveys.positioning"></div>
 
 ### Field Positioning and Related Surveys
 
+- **`OpenAI 2026`** Research acceleration: The jagged frontier. [[report](https://openai.com/index/research-acceleration-jagged-frontier/)]
+- **`METR 2026`** Independent Assessment of AI R&D Acceleration at Anthropic in October 2026. [[report](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/)]
+- **`arXiv 2026`** The Last AI Built by Humans: Toward Genuine Recursive Self-Improvement. [[paper](https://arxiv.org/abs/2609.11873)] [[companion](https://github.com/theseus-labs-rsi/awesome-rsi)]
+- **`arXiv 2026`** Safety in Self-Evolving Agents: A Survey. [[paper](https://arxiv.org/abs/2610.00093)] [[companion](https://github.com/xaddwell/awesome-self-evolving-agent-safety)]
+- **`OpenAI 2026`** Research acceleration: The view inside OpenAI. [[report](https://openai.com/index/research-acceleration-view-inside-openai/)]
 - **`TMLR 2026`** A Survey of Self-Evolving Agents: What, When, How, and Where to Evolve on the Path to Artificial Super Intelligence. [[paper](https://arxiv.org/abs/2507.21046)] [[companion](https://github.com/CharlesQ9/Self-Evolving-Agents)]
 - **`SSRN 2026`** A Systematic Survey of Self-Evolving Agents: From Model-Centric to Environment-Driven Co-Evolution. [[paper](https://doi.org/10.2139/ssrn.6626878)]
 - **`arXiv 2026`** Agentic Environment Engineering for LLMs: A Survey of Environment Modeling, Synthesis, Evaluation, and Application. [[paper](https://arxiv.org/abs/2606.12191)]
@@ -260,7 +270,7 @@ L0–L4 taxonomy and all 549 manuscript-used papers are presented below.
 <em><b>Figure 4.</b> The three training relations, read left to right as the party emitting the training signal moves further from the trainee and the signal becomes harder to fabricate.</em>
 </div>
 
-**↪️ Jump to:** [Single-Model Self-Training (51)](#L1.self_training) · [Competitive Self-Play (41)](#L1.self_play) · [Cooperative Co-Evolution (34)](#L1.co_evolution) · [Reliability and the Fixed-Scaffold Limit (11)](#L1.reliability)
+**↪️ Jump to:** [Single-Model Self-Training (51)](#L1.self_training) · [Competitive Self-Play (41)](#L1.self_play) · [Cooperative Co-Evolution (35)](#L1.co_evolution) · [Reliability and the Fixed-Scaffold Limit (11)](#L1.reliability)
 
 <div id="L1.self_training"></div>
 
@@ -368,6 +378,7 @@ L0–L4 taxonomy and all 549 manuscript-used papers are presented below.
 
 ### Cooperative Co-Evolution
 
+- **`arXiv 2026`** Self-Evolving Coding Agents via Harness-Policy Optimization. [[paper](https://arxiv.org/abs/2610.22791)] [[code](https://github.com/MSR-Orchard/Self-HPO)] [[weights](https://huggingface.co/self-hpo)]
 - **`arXiv 2026`** ARISE: Agent Reasoning with Intrinsic Skill Evolution in Hierarchical Reinforcement Learning. [[paper](https://arxiv.org/abs/2603.16060)] [[code](https://github.com/Skylanding/ARISE)]
 - **`arXiv 2026`** Be My Tutor: On-Policy Co-Distillation for Mutual LLM Improvement via Peer Feedback. [[paper](https://arxiv.org/abs/2606.14368)]
 - **`arXiv 2026`** Co-Evolution of Policy and Internal Reward for Language Agents. [[paper](https://arxiv.org/abs/2604.03098)]
@@ -433,7 +444,7 @@ L0–L4 taxonomy and all 549 manuscript-used papers are presented below.
 <em><b>Figure 5.</b> The widening scaffold scope, from a single prompt or code artifact out to the runtime harness that encloses them all. Each wider region presupposes the narrower objects it organizes, while the improver and criterion stay fixed.</em>
 </div>
 
-**↪️ Jump to:** [Definition and the Scaffold Boundary (4)](#L2.definition) · [Prompts and Programs (17)](#L2.prompts_programs) · [Architecture and Workflows (77)](#L2.architecture_workflows) · [Skills and Experience (106)](#L2.skills_experience) · [Memory and Retrieval (31)](#L2.memory_retrieval) · [Runtime Harness (14)](#L2.runtime_harness) · [Reliability and the Fixed-Improver Limit (8)](#L2.reliability)
+**↪️ Jump to:** [Definition and the Scaffold Boundary (4)](#L2.definition) · [Prompts and Programs (17)](#L2.prompts_programs) · [Architecture and Workflows (77)](#L2.architecture_workflows) · [Skills and Experience (106)](#L2.skills_experience) · [Memory and Retrieval (31)](#L2.memory_retrieval) · [Runtime Harness (14)](#L2.runtime_harness) · [Reliability and the Fixed-Improver Limit (9)](#L2.reliability)
 
 <div id="L2.definition"></div>
 
@@ -718,6 +729,7 @@ L0–L4 taxonomy and all 549 manuscript-used papers are presented below.
 
 ### Reliability and the Fixed-Improver Limit
 
+- **`arXiv 2026`** RRSI: Regularized Recursive Self-Improvement of Agent Harnesses. [[paper](https://arxiv.org/abs/2609.24972)] [[code](https://github.com/google-research/rrsi)]
 - **`arXiv 2026`** 391 Consecutive Sessions: Written by AI, Managed by AI: Semantic Space Control and Index Sickness Elimination Across 391 Consecutive Sessions. [[paper](https://arxiv.org/abs/2606.19121)] [[code](https://github.com/huidev2025/CSF)]
 - **`ACL 2026 Findings`** ErrorProbe: Towards Self-Improving Error Diagnosis in Multi-Agent Systems. [[paper](https://arxiv.org/abs/2604.17658)]
 - **`arXiv 2026`** From Failed Trajectories to Reliable Agents: From Failed Trajectories to Reliable LLM Agents: Diagnosing and Repairing Harness Flaws. [[paper](https://arxiv.org/abs/2606.06324)] [[code](https://github.com/HarnessFix/HarnessFix)]
@@ -741,7 +753,7 @@ L0–L4 taxonomy and all 549 manuscript-used papers are presented below.
 <em><b>Figure 6.</b> The current improver helps produce or select a candidate successor to its own update mechanism. After external audit and promotion, the retained updater governs later proposal, selection, commit, and rollback under a fixed criterion.</em>
 </div>
 
-**↪️ Jump to:** [Self-Referential Agents (10)](#L3.self_referential) · [Learning Better Improvement Strategies (7)](#L3.learned_improvement) · [Reliability and the Fixed-Criterion Limit (4)](#L3.reliability)
+**↪️ Jump to:** [Self-Referential Agents (10)](#L3.self_referential) · [Learning Better Improvement Strategies (8)](#L3.learned_improvement) · [Reliability and the Fixed-Criterion Limit (5)](#L3.reliability)
 
 <div id="L3.self_referential"></div>
 
@@ -762,6 +774,7 @@ L0–L4 taxonomy and all 549 manuscript-used papers are presented below.
 
 ### Learning Better Improvement Strategies
 
+- **`arXiv 2026`** VERSE: Verified Self-Evolving Optimizer for Agent Harnesses. [[paper](https://arxiv.org/abs/2610.02616)] [[code](https://github.com/wzekai/VERSE)]
 - **`arXiv 2026`** A-Evolve-Training: Autonomous Post-Training of a 30B Model. [[paper](https://arxiv.org/abs/2606.20657)] [[code](https://github.com/A-EVO-Lab/A-EVOLVE)]
 - **`arXiv 2026`** AREX: Towards a Recursively Self-Improving Agent for Deep Research. [[paper](https://arxiv.org/abs/2607.21461)]
 - **`arXiv 2026`** EvoTrainer: Co-Evolving LLM Policies and Training Harnesses for Autonomous Agentic Reinforcement Learning. [[paper](https://arxiv.org/abs/2606.03108)] [[code](https://github.com/AlibabaResearch/DAMO-ConvAI/tree/main/EvoTrainer)]
@@ -774,6 +787,7 @@ L0–L4 taxonomy and all 549 manuscript-used papers are presented below.
 
 ### Reliability and the Fixed-Criterion Limit
 
+- **`arXiv 2026`** Recursive self-improvement of AI research agents. [[paper](https://arxiv.org/abs/2609.26457)] [[blog](https://www.weco.ai/blog/first-evidence-of-recursive-self-improvement)]
 - **`arXiv 2026`** ImprovEvolve: Basin-Hopping Meets LLM-Guided Evolutionary Search. [[paper](https://arxiv.org/abs/2602.10233)]
 - **`ICML 2026 Workshop`** Self-Supervised Theorem Discovery: Self-Supervised Theorem Discovery in a Formal Axiomatic System. [[paper](https://arxiv.org/abs/2606.28747)]
 - **`arXiv 2025`** AlphaEvolve: A Coding Agent for Scientific and Algorithmic Discovery. [[paper](https://arxiv.org/abs/2506.13131)] [[code](https://github.com/google-deepmind/alphaevolve_results)] [[project](https://deepmind.google/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms)]
@@ -835,7 +849,7 @@ L0–L4 taxonomy and all 549 manuscript-used papers are presented below.
 
 ## 🛡️ Cross-Level Reliability: Evidence, Acceptance, and Control <sub><a href="#toc">↑ contents</a></sub>
 
-> Works supporting the survey's cross-level synthesis of shared failure modes, external audit signals, promotion reliability, and audit independence under compromise.
+> Works on shared failure modes, external audit signals, promotion reliability, and audit independence under compromise.
 
 <div align="center">
 <img src="assets/sec8_ladder.png" width="90%" alt="The reliability ladder for self-evolving agents"/>
@@ -843,12 +857,13 @@ L0–L4 taxonomy and all 549 manuscript-used papers are presented below.
 <em><b>Figure 7.</b> Each step is a deeper evolution target, and each card pairs it with the external audit and the control that a claim at that depth requires. The rise of the steps is self-evolution depth, not capability or reliability.</em>
 </div>
 
-**↪️ Jump to:** [External Audit Across Self-Evolution Levels (3)](#cross_level.external_audit) · [Level-Specific Audit Failures and Evaluation Horizons (3)](#cross_level.failure_modes) · [Preserving Audit Independence Under Compromise (2)](#cross_level.audit_independence)
+**↪️ Jump to:** [External Audit Across Self-Evolution Levels (4)](#cross_level.external_audit) · [Level-Specific Audit Failures and Evaluation Horizons (6)](#cross_level.failure_modes) · [Preserving Audit Independence Under Compromise (2)](#cross_level.audit_independence)
 
 <div id="cross_level.external_audit"></div>
 
 ### External Audit Across Self-Evolution Levels
 
+- **`arXiv 2026`** Which Self-Improvements Should We Trust? Reliable Self-Improvement When Agents Reuse Their Benchmarks. [[paper](https://arxiv.org/abs/2609.33180)]
 - **`arXiv 2026`** Anytime-Valid Certificates: Self-Evolving Agents with Anytime-Valid Certificates. [[paper](https://arxiv.org/abs/2607.00871)]
 - **`arXiv 2026`** Held-Out Selection: Recursive Self-Evolving Agents via Held-Out Selection. [[paper](https://arxiv.org/abs/2606.28374)]
 - **`arXiv 2026`** PACE (Acceptance Tests): PACE: Anytime-Valid Acceptance Tests for Self-Evolving Agents. [[paper](https://arxiv.org/abs/2606.08106)]
@@ -857,6 +872,9 @@ L0–L4 taxonomy and all 549 manuscript-used papers are presented below.
 
 ### Level-Specific Audit Failures and Evaluation Horizons
 
+- **`arXiv 2026`** The Resolution Hypothesis: Agent Evolution's Key Is Identifying Improvements. [[paper](https://arxiv.org/abs/2611.23068)] [[project](https://lineshogan.github.io/resolution-hypothesis/)]
+- **`arXiv 2026`** Are Self-Evolving Agents Continual Learners? [[paper](https://arxiv.org/abs/2610.25858)]
+- **`arXiv 2026`** Safety Must Survive Self-Improvement: Why Failures Persist and How Agents Recover. [[paper](https://arxiv.org/abs/2610.01073)] [[project](https://RSI-Safety.github.io/)]
 - **`arXiv 2026`** Generative-Evaluative Agreement: Generative-Evaluative Agreement: A Necessary Validity Criterion for LLM-Enabled Adaptive Assessment. [[paper](https://arxiv.org/abs/2605.19529)]
 - **`ICML 2026`** Not Always Faithful Self-Evolvers: Large Language Model Agents Are Not Always Faithful Self-Evolvers. [[paper](https://arxiv.org/abs/2601.22436)] [[code](https://github.com/Dreamcatcher0622/Faithfulness)]
 - **`ICML 2026 Workshop`** SEVA: SEVA: Self-Evolving Verification Agent with Process Reward for Fact Attribution. [[paper](https://arxiv.org/abs/2606.29713)] [[code](https://github.com/Justin0504/Verifiable_agent)]
@@ -874,7 +892,7 @@ L0–L4 taxonomy and all 549 manuscript-used papers are presented below.
 
 ## 🚀 Open Problems and Outlook <sub><a href="#toc">↑ contents</a></sub>
 
-> Works cited in the research agenda on capability growth, longitudinal and adaptive evaluation, deployment, and scalable oversight.
+> Works informing the research agenda on capability growth, longitudinal and adaptive evaluation, deployment, and scalable oversight.
 
 <div align="center">
 <img src="assets/sec9_applications.png" width="90%" alt="Applications and staged deployment of self-evolving agents"/>
@@ -882,7 +900,7 @@ L0–L4 taxonomy and all 549 manuscript-used papers are presented below.
 <em><b>Figure 8.</b> Across executable engineering, persistent digital agents, scientific discovery, and embodied or high-stakes systems, the available evidence ranges from executable checks to expert review and backtests. Wider deployment requires staged evaluation against a declared external target.</em>
 </div>
 
-**↪️ Jump to:** [Evolution: Capability Growth and Learning Over Time (2)](#open_problems.evolution) · [Evaluation: Longitudinal Measurement and Adaptive Auditing (22)](#open_problems.evaluation) · [Applications: From Updates to Deployment (5)](#open_problems.applications) · [Governance: Goal Preservation and Scalable Oversight (1)](#open_problems.governance)
+**↪️ Jump to:** [Evolution: Capability Growth and Learning Over Time (2)](#open_problems.evolution) · [Evaluation: Longitudinal Measurement and Adaptive Auditing (23)](#open_problems.evaluation) · [Applications: From Updates to Deployment (5)](#open_problems.applications) · [Governance: Goal Preservation and Scalable Oversight (2)](#open_problems.governance)
 
 <div id="open_problems.evolution"></div>
 
@@ -895,6 +913,7 @@ L0–L4 taxonomy and all 549 manuscript-used papers are presented below.
 
 ### Evaluation: Longitudinal Measurement and Adaptive Auditing
 
+- **`arXiv 2026`** EvalResearchBench: Can AI Agents Build Their Own Feedback for Recursive Self-Improvement? [[paper](https://arxiv.org/abs/2610.04184)] [[framework](https://github.com/Mercury7353/self-evaluation-bench)] [[project](https://mercury7353.github.io/self-evaluation-bench/)]
 - **`arXiv 2026`** Agent2 RL-Bench: Can LLM Agents Engineer Agentic RL Post-Training? [[paper](https://arxiv.org/abs/2604.10547)]
 - **`ACL 2026 Findings`** AgenticEval: AgenticEval: Toward Agentic and Self-Evolving Safety Evaluation of Large Language Models. [[paper](https://arxiv.org/abs/2509.26100)]
 - **`arXiv 2026`** BenchTrace: BenchTrace: A Benchmark for Testing Reflection Ability and Controlled Evolution in LLM Agents. [[paper](https://arxiv.org/abs/2605.29225)] [[code](https://github.com/Alab-NII/BenchTrace)]
@@ -932,6 +951,7 @@ L0–L4 taxonomy and all 549 manuscript-used papers are presented below.
 
 ### Governance: Goal Preservation and Scalable Oversight
 
+- **`arXiv 2026`** What if automating AI R&D triggers an intelligence explosion? [[paper](https://arxiv.org/abs/2609.36054)] [[report](https://www.governance.ai/research-paper/what-if-automating-ai-r-d-triggers-an-intelligence-explosion)]
 - **`Microsoft Research 2026`** Agentic evolution: From self-improving agents to co-evolving human–AI systems. [[paper](https://www.microsoft.com/en-us/research/publication/agentic-evolution-from-self-improving-agents-to-co-evolving-human-ai-systems)]
 
 ---
