@@ -7,7 +7,7 @@
 <strong>A curated collection of research on <em>self-evolving agents</em>, advancing reliable AI self-improvement.</strong><br>
 
 <p align="center">
-  <a href="#paper-catalog"><img alt="Works" src="https://img.shields.io/badge/works-564-6C5CE7?style=flat-square"></a>
+  <a href="#paper-catalog"><img alt="Works" src="https://img.shields.io/badge/works-565-6C5CE7?style=flat-square"></a>
   <!--
   <a href="https://arxiv.org/abs/XXXX.XXXXX"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b?style=flat-square&logo=arxiv&logoColor=white"></a>
   <a href="https://huggingface.co/papers/"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=black"></a>
@@ -109,7 +109,7 @@ Across all levels, reliable self-evolution depends on whether evaluation and ove
 
 This repository is a living companion to the survey, organized by its L0–L4
 taxonomy and reliability framework. The catalog contains the original **549
-manuscript-used works** and **15 subsequent additions**. Catalog updates may
+manuscript-used works** and **16 subsequent additions**. Catalog updates may
 precede manuscript revisions; the additions are not yet included in the current
 survey PDF. Papers labeled `arXiv` are preprints; official research reports are
 identified by their publishing organization.
@@ -120,7 +120,7 @@ identified by their publishing organization.
 
 <div id="toc"></div>
 <details open>
-<summary><strong>Browse 564 works by self-evolution level</strong></summary>
+<summary><strong>Browse 565 works by self-evolution level</strong></summary>
 
 - [📚 Surveys and Positioning](#surveys-and-positioning) `29`
 - [✍️ L0: Output-Level Self-Evolution](#l0-output-level-self-evolution) `42`
@@ -128,7 +128,7 @@ identified by their publishing organization.
 - [🧰 L2: Scaffold-Level Self-Evolution](#l2-scaffold-level-self-evolution) `258`
 - [🔁 L3: Improver-Level Self-Evolution](#l3-improver-level-self-evolution) `23`
 - [🎯 L4: Criterion-Level Self-Evolution](#l4-criterion-level-self-evolution) `30`
-- [🛡️ Cross-Level Reliability: Evidence, Acceptance, and Control](#cross-level-reliability-evidence-acceptance-and-control) `12`
+- [🛡️ Cross-Level Reliability: Evidence, Acceptance, and Control](#cross-level-reliability-evidence-acceptance-and-control) `13`
 - [🚀 Open Problems and Outlook](#open-problems-and-outlook) `32`
 - [⚖️ License](#license)
 
@@ -857,7 +857,7 @@ identified by their publishing organization.
 <em><b>Figure 7.</b> Each step is a deeper evolution target, and each card pairs it with the external audit and the control that a claim at that depth requires. The rise of the steps is self-evolution depth, not capability or reliability.</em>
 </div>
 
-**↪️ Jump to:** [External Audit Across Self-Evolution Levels (4)](#cross_level.external_audit) · [Level-Specific Audit Failures and Evaluation Horizons (6)](#cross_level.failure_modes) · [Preserving Audit Independence Under Compromise (2)](#cross_level.audit_independence)
+**↪️ Jump to:** [External Audit Across Self-Evolution Levels (4)](#cross_level.external_audit) · [Level-Specific Audit Failures and Evaluation Horizons (7)](#cross_level.failure_modes) · [Preserving Audit Independence Under Compromise (2)](#cross_level.audit_independence)
 
 <div id="cross_level.external_audit"></div>
 
@@ -872,6 +872,7 @@ identified by their publishing organization.
 
 ### Level-Specific Audit Failures and Evaluation Horizons
 
+- **`arXiv 2026`** Ambient Authority: Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents. [[paper](https://arxiv.org/abs/2612.07857)] [[code](https://github.com/yagobski/EvoPrivacy)]
 - **`arXiv 2026`** The Resolution Hypothesis: Agent Evolution's Key Is Identifying Improvements. [[paper](https://arxiv.org/abs/2611.23068)] [[project](https://lineshogan.github.io/resolution-hypothesis/)]
 - **`arXiv 2026`** Are Self-Evolving Agents Continual Learners? [[paper](https://arxiv.org/abs/2610.25858)]
 - **`arXiv 2026`** Safety Must Survive Self-Improvement: Why Failures Persist and How Agents Recover. [[paper](https://arxiv.org/abs/2610.01073)] [[project](https://RSI-Safety.github.io/)]
