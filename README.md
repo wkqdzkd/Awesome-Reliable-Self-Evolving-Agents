@@ -7,7 +7,7 @@
 <strong>A curated collection of research on <em>self-evolving agents</em>, advancing reliable AI self-improvement.</strong><br>
 
 <p align="center">
-  <a href="#paper-catalog"><img alt="Works" src="https://img.shields.io/badge/works-564-6C5CE7?style=flat-square"></a>
+  <a href="#paper-catalog"><img alt="Works" src="https://img.shields.io/badge/works-565-6C5CE7?style=flat-square"></a>
   <!--
   <a href="https://arxiv.org/abs/XXXX.XXXXX"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b?style=flat-square&logo=arxiv&logoColor=white"></a>
   <a href="https://huggingface.co/papers/"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=black"></a>
@@ -85,7 +85,7 @@ Each transition is classified by the **deepest evolution target whose active sem
 | --- | --- | --- | ---: |
 | [![L0-Output](https://img.shields.io/badge/L0-Output-57B36F?style=flat-square)](#l0-output-level-self-evolution) | Current output or task-local trajectory | Self-confirmation | 42 |
 | [![L1-Model](https://img.shields.io/badge/L1-Model-00A8BD?style=flat-square)](#l1-model-level-self-evolution) | Trainable model or policy state | Model collapse | 138 |
-| [![L2-Scaffold](https://img.shields.io/badge/L2-Scaffold-2496E8?style=flat-square)](#l2-scaffold-level-self-evolution) | Scaffold | Scaffold overfitting | 258 |
+| [![L2-Scaffold](https://img.shields.io/badge/L2-Scaffold-2496E8?style=flat-square)](#l2-scaffold-level-self-evolution) | Scaffold | Scaffold overfitting | 259 |
 | [![L3-Improver](https://img.shields.io/badge/L3-Improver-7782DA?style=flat-square)](#l3-improver-level-self-evolution) | Improver | Metric capture | 23 |
 | [![L4-Criterion](https://img.shields.io/badge/L4-Criterion-C65D97?style=flat-square)](#l4-criterion-level-self-evolution) | Criterion | Criterion drift | 30 |
 
@@ -109,7 +109,7 @@ Across all levels, reliable self-evolution depends on whether evaluation and ove
 
 This repository is a living companion to the survey, organized by its L0–L4
 taxonomy and reliability framework. The catalog contains the original **549
-manuscript-used works** and **15 subsequent additions**. Catalog updates may
+manuscript-used works** and **16 subsequent additions**. Catalog updates may
 precede manuscript revisions; the additions are not yet included in the current
 survey PDF. Papers labeled `arXiv` are preprints; official research reports are
 identified by their publishing organization.
@@ -120,12 +120,12 @@ identified by their publishing organization.
 
 <div id="toc"></div>
 <details open>
-<summary><strong>Browse 564 works by self-evolution level</strong></summary>
+<summary><strong>Browse 565 works by self-evolution level</strong></summary>
 
 - [📚 Surveys and Positioning](#surveys-and-positioning) `29`
 - [✍️ L0: Output-Level Self-Evolution](#l0-output-level-self-evolution) `42`
 - [🧠 L1: Model-Level Self-Evolution](#l1-model-level-self-evolution) `138`
-- [🧰 L2: Scaffold-Level Self-Evolution](#l2-scaffold-level-self-evolution) `258`
+- [🧰 L2: Scaffold-Level Self-Evolution](#l2-scaffold-level-self-evolution) `259`
 - [🔁 L3: Improver-Level Self-Evolution](#l3-improver-level-self-evolution) `23`
 - [🎯 L4: Criterion-Level Self-Evolution](#l4-criterion-level-self-evolution) `30`
 - [🛡️ Cross-Level Reliability: Evidence, Acceptance, and Control](#cross-level-reliability-evidence-acceptance-and-control) `12`
@@ -444,7 +444,7 @@ identified by their publishing organization.
 <em><b>Figure 5.</b> The widening scaffold scope, from a single prompt or code artifact out to the runtime harness that encloses them all. Each wider region presupposes the narrower objects it organizes, while the improver and criterion stay fixed.</em>
 </div>
 
-**↪️ Jump to:** [Definition and the Scaffold Boundary (4)](#L2.definition) · [Prompts and Programs (17)](#L2.prompts_programs) · [Architecture and Workflows (77)](#L2.architecture_workflows) · [Skills and Experience (106)](#L2.skills_experience) · [Memory and Retrieval (31)](#L2.memory_retrieval) · [Runtime Harness (14)](#L2.runtime_harness) · [Reliability and the Fixed-Improver Limit (9)](#L2.reliability)
+**↪️ Jump to:** [Definition and the Scaffold Boundary (4)](#L2.definition) · [Prompts and Programs (17)](#L2.prompts_programs) · [Architecture and Workflows (77)](#L2.architecture_workflows) · [Skills and Experience (106)](#L2.skills_experience) · [Memory and Retrieval (31)](#L2.memory_retrieval) · [Runtime Harness (15)](#L2.runtime_harness) · [Reliability and the Fixed-Improver Limit (9)](#L2.reliability)
 
 <div id="L2.definition"></div>
 
@@ -710,6 +710,7 @@ identified by their publishing organization.
 
 ### Runtime Harness
 
+- **`ICLR 2027`** AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation. [[paper](https://arxiv.org/abs/2609.35530)]
 - **`ICLR 2026 Workshop`** AutoHarness: improving LLM agents by automatically synthesizing a code harness. [[paper](https://openreview.net/forum?id=g9rEYVNn5T)]
 - **`FSE 2026`** AutonomyLens: AutonomyLens: A Self-Evolving Simulation-Based Testing Loop for Autonomous Systems. [[paper](https://arxiv.org/abs/2604.11672)]
 - **`arXiv 2026`** Continual Harness: Continual Harness: Online Adaptation for Self-Improving Foundation Agents. [[paper](https://arxiv.org/abs/2605.09998)] [[code](https://github.com/sethkarten/continual-harness)]
@@ -724,7 +725,6 @@ identified by their publishing organization.
 - **`arXiv 2026`** Self-Harness: Harnesses That Improve Themselves. [[paper](https://arxiv.org/abs/2606.09498)]
 - **`arXiv 2026`** SemaClaw: a step towards general-purpose personal AI agents through harness engineering. [[paper](https://arxiv.org/abs/2604.11548)]
 - **`arXiv 2026`** The last harness you'll ever build. [[paper](https://arxiv.org/abs/2604.21003)]
-- **`ICLR 2027`** AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation. [[paper](https://arxiv.org/abs/2609.35530)]
 
 <div id="L2.reliability"></div>
 
