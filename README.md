@@ -7,7 +7,7 @@
 <strong>A curated collection of research on <em>self-evolving agents</em>, advancing reliable AI self-improvement.</strong><br>
 
 <p align="center">
-  <a href="#paper-catalog"><img alt="Works" src="https://img.shields.io/badge/works-576-6C5CE7?style=flat-square"></a>
+  <a href="#paper-catalog"><img alt="Works" src="https://img.shields.io/badge/works-581-6C5CE7?style=flat-square"></a>
   <!--
   <a href="https://arxiv.org/abs/XXXX.XXXXX"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b?style=flat-square&logo=arxiv&logoColor=white"></a>
   <a href="https://huggingface.co/papers/"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=black"></a>
@@ -84,9 +84,9 @@ Each transition is classified by the **deepest evolution target whose active sem
 
 | Level | Deepest active evolution target | Characteristic failure | Works |
 | --- | --- | --- | ---: |
-| [![L0-Output](https://img.shields.io/badge/L0-Output-57B36F?style=flat-square)](#l0-output-level-self-evolution) | Current output or task-local trajectory | Self-confirmation | 42 |
+| [![L0-Output](https://img.shields.io/badge/L0-Output-57B36F?style=flat-square)](#l0-output-level-self-evolution) | Current output or task-local trajectory | Self-confirmation | 43 |
 | [![L1-Model](https://img.shields.io/badge/L1-Model-00A8BD?style=flat-square)](#l1-model-level-self-evolution) | Trainable model or policy state | Model collapse | 138 |
-| [![L2-Scaffold](https://img.shields.io/badge/L2-Scaffold-2496E8?style=flat-square)](#l2-scaffold-level-self-evolution) | Scaffold | Scaffold overfitting | 260 |
+| [![L2-Scaffold](https://img.shields.io/badge/L2-Scaffold-2496E8?style=flat-square)](#l2-scaffold-level-self-evolution) | Scaffold | Scaffold overfitting | 262 |
 | [![L3-Improver](https://img.shields.io/badge/L3-Improver-7782DA?style=flat-square)](#l3-improver-level-self-evolution) | Improver | Metric capture | 24 |
 | [![L4-Criterion](https://img.shields.io/badge/L4-Criterion-C65D97?style=flat-square)](#l4-criterion-level-self-evolution) | Criterion | Criterion drift | 30 |
 
@@ -110,7 +110,7 @@ Across all levels, reliable self-evolution depends on whether evaluation and ove
 
 This repository is a living companion to the survey, organized by its L0–L4
 taxonomy and reliability framework. The catalog contains the original **549
-manuscript-used works** and **27 subsequent additions**. Catalog updates may
+manuscript-used works** and **32 subsequent additions**. Catalog updates may
 precede manuscript revisions; the additions are not yet included in the current
 survey PDF. Papers labeled `arXiv` are preprints; official research reports are
 identified by their publishing organization.
@@ -121,16 +121,16 @@ identified by their publishing organization.
 
 <div id="toc"></div>
 <details open>
-<summary><strong>Browse 576 works by self-evolution level</strong></summary>
+<summary><strong>Browse 581 works by self-evolution level</strong></summary>
 
-- [📚 Surveys and Positioning](#surveys-and-positioning) `31`
-- [✍️ L0: Output-Level Self-Evolution](#l0-output-level-self-evolution) `42`
+- [📚 Surveys and Positioning](#surveys-and-positioning) `32`
+- [✍️ L0: Output-Level Self-Evolution](#l0-output-level-self-evolution) `43`
 - [🧠 L1: Model-Level Self-Evolution](#l1-model-level-self-evolution) `138`
-- [🧰 L2: Scaffold-Level Self-Evolution](#l2-scaffold-level-self-evolution) `260`
+- [🧰 L2: Scaffold-Level Self-Evolution](#l2-scaffold-level-self-evolution) `262`
 - [🔁 L3: Improver-Level Self-Evolution](#l3-improver-level-self-evolution) `24`
 - [🎯 L4: Criterion-Level Self-Evolution](#l4-criterion-level-self-evolution) `30`
 - [🛡️ Cross-Level Reliability: Evidence, Acceptance, and Control](#cross-level-reliability-evidence-acceptance-and-control) `18`
-- [🚀 Open Problems and Outlook](#open-problems-and-outlook) `33`
+- [🚀 Open Problems and Outlook](#open-problems-and-outlook) `34`
 - [⚖️ License](#license)
 
 </details>
@@ -155,6 +155,7 @@ identified by their publishing organization.
 - **`METR 2026`** Independent Assessment of AI R&D Acceleration at Anthropic in October 2026. [[report](https://metr.org/blog/2026-11-05-anthropic-ai-rd-acceleration-assessment/)]
 - **`arXiv 2026`** The Last AI Built by Humans: Toward Genuine Recursive Self-Improvement. [[paper](https://arxiv.org/abs/2609.11873)] [[companion](https://github.com/theseus-labs-rsi/awesome-rsi)]
 - **`arXiv 2026`** Safety in Self-Evolving Agents: A Survey. [[paper](https://arxiv.org/abs/2610.00093)] [[companion](https://github.com/xaddwell/awesome-self-evolving-agent-safety)]
+- **`Research Square 2026`** What's Missing in Autonomous Research? A Systematization of Systems, Benchmarks, and Verification. [[paper](https://doi.org/10.21203/rs.3.rs-10060294/v1)] [[project](https://haizhaoyang.github.io/research/autoresearch-survey.html)]
 - **`OpenAI 2026`** Research acceleration: The view inside OpenAI. [[report](https://openai.com/index/research-acceleration-view-inside-openai/)]
 - **`TMLR 2026`** A Survey of Self-Evolving Agents: What, When, How, and Where to Evolve on the Path to Artificial Super Intelligence. [[paper](https://arxiv.org/abs/2507.21046)] [[companion](https://github.com/CharlesQ9/Self-Evolving-Agents)]
 - **`SSRN 2026`** A Systematic Survey of Self-Evolving Agents: From Model-Centric to Environment-Driven Co-Evolution. [[paper](https://doi.org/10.2139/ssrn.6626878)]
@@ -223,6 +224,7 @@ identified by their publishing organization.
 
 ### Search, Verification, and Acceptance
 
+- **`arXiv 2026`** AutoSR: Automatic Symbolic Regression by Searching Research States. [[paper](https://arxiv.org/abs/2608.16876)] [[code](https://github.com/AutoResearch-Factory/AutoSR)] [[project](https://autosr.app)]
 - **`arXiv 2026`** CoSPlay: Cooperative Self-Play at Test-Time with Self-Generated Code and Unit Test. [[paper](https://arxiv.org/abs/2605.23491)] [[code](https://github.com/sanae-ai/CosPlay)]
 - **`ACL 2026 Findings`** Inference-Time Scaling of Verification: Self-Evolving Deep Research Agents via Test-Time Rubric-Guided Verification (DeepVerifier). [[paper](https://arxiv.org/abs/2601.15808)] [[code](https://github.com/yxwan123/DeepVerifier)]
 - **`Nature Communications 2026`** Reasoning in Machine Vision by Learning Fast and Slow Thinking. [[paper](https://arxiv.org/abs/2506.22075)]
@@ -492,6 +494,7 @@ identified by their publishing organization.
 - **`arXiv 2026`** Agentic Hardware Design as Repository-Level Code Evolution (HORIZON). [[paper](https://arxiv.org/abs/2606.28279)]
 - **`arXiv 2026`** Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses. [[paper](https://arxiv.org/abs/2604.25850)] [[code](https://github.com/china-qijizhifeng/agentic-harness-engineering)]
 - **`arXiv 2026`** AgentX: Towards Agent-Driven Self-Iteration of Industrial Recommender Systems. [[paper](https://arxiv.org/abs/2606.26859)]
+- **`arXiv 2026`** AgonAlpha: Autonomous Alpha Discovery via Prompt Economy and Scalable Agentic Search. [[paper](https://arxiv.org/abs/2608.11250)] [[code](https://github.com/AutoResearch-Factory/AgonAlpha)]
 - **`arXiv 2026`** AgRefactor: Self-Evolving Agentic Workflow for HLS Compatibility and Performance. [[paper](https://arxiv.org/abs/2606.30949)]
 - **`arXiv 2026`** AIRA-Compose / AIRA-Design: Agentic Discovery of Neural Architectures: AIRA-Compose and AIRA-Design. [[paper](https://arxiv.org/abs/2605.15871)]
 - **`arXiv 2026`** ArtiCAD: Articulated CAD Assembly Design via Multi-Agent Code Generation. [[paper](https://arxiv.org/abs/2604.10992)]
@@ -714,6 +717,7 @@ identified by their publishing organization.
 ### Runtime Harness
 
 - **`ICLR 2027`** AutoRef: Harness Optimization for Agentic Multi-Reference Image Generation. [[paper](https://arxiv.org/abs/2609.35530)] [[code](https://github.com/KuOnoda/AutoRef)]
+- **`arXiv 2026`** Agon: An Autonomous Large-Scale Omnidisciplinary Research System Built on Prompt Economy. [[paper](https://arxiv.org/abs/2606.24177)] [[code](https://github.com/AutoResearch-Factory/Agon)] [[project](https://haizhaoyang.github.io/research/autoresearch.html)]
 - **`ICLR 2026 Workshop`** AutoHarness: improving LLM agents by automatically synthesizing a code harness. [[paper](https://openreview.net/forum?id=g9rEYVNn5T)]
 - **`FSE 2026`** AutonomyLens: AutonomyLens: A Self-Evolving Simulation-Based Testing Loop for Autonomous Systems. [[paper](https://arxiv.org/abs/2604.11672)]
 - **`arXiv 2026`** Continual Harness: Continual Harness: Online Adaptation for Self-Improving Foundation Agents. [[paper](https://arxiv.org/abs/2605.09998)] [[code](https://github.com/sethkarten/continual-harness)]
@@ -942,6 +946,7 @@ identified by their publishing organization.
 - **`arXiv 2026`** PostTrainBench: Can LLM Agents Automate LLM Post-Training? [[paper](https://arxiv.org/abs/2603.08640)]
 - **`arXiv 2026`** RSIBench-Data: Benchmarking Data-Centric Research for Recursive Self-Improvement. [[paper](https://arxiv.org/abs/2607.25886)]
 - **`arXiv 2026`** SAGE (Socialized Evolution): SAGE: A Quantitative Evaluation of Socialized Evolution in Agent Ecosystems. [[paper](https://arxiv.org/abs/2606.03544)]
+- **`arXiv 2026`** SciΠvot: Benchmarking Principal-Investigator Judgment at Pivotal Moments of Scientific AutoResearch Agents. [[paper](https://arxiv.org/abs/2610.21082)] [[code](https://github.com/AutoResearch-Factory/SciPIvot)] [[project](https://autoresearch-factory.github.io/SciPIvot/)]
 - **`arXiv 2026`** SE-Bench: SE-BENCH: Benchmarking Self-Evolution with Knowledge Internalization. [[paper](https://arxiv.org/abs/2602.04811)] [[code](https://github.com/thunlp/SE-Bench)]
 - **`arXiv 2026`** SEA-Eval: SEA-Eval: A Benchmark for Evaluating Self-Evolving Agents Beyond Episodic Assessment. [[paper](https://arxiv.org/abs/2604.08988)]
 - **`arXiv 2026`** SEAGym: SEAGym: An Evaluation Environment for Self-Evolving LLM Agents. [[paper](https://arxiv.org/abs/2606.17546)]
