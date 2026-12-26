@@ -7,7 +7,7 @@
 <strong>A curated collection of research on <em>self-evolving agents</em>, advancing reliable AI self-improvement.</strong><br>
 
 <p align="center">
-  <a href="#paper-catalog"><img alt="Works" src="https://img.shields.io/badge/works-576-6C5CE7?style=flat-square"></a>
+  <a href="#paper-catalog"><img alt="Works" src="https://img.shields.io/badge/works-577-6C5CE7?style=flat-square"></a>
   <!--
   <a href="https://arxiv.org/abs/XXXX.XXXXX"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b?style=flat-square&logo=arxiv&logoColor=white"></a>
   <a href="https://huggingface.co/papers/"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=black"></a>
@@ -33,7 +33,7 @@
 
 ## 🔥 What's New
 
-- **December 23, 2026** — Added **12 works**, including AutoRef from [PR #2](https://github.com/wkqdzkd/Awesome-Reliable-Self-Evolving-Agents/pull/2), nine preprints on self-improvement and reliability, and two Anthropic reports on AI R&D. The catalog now contains **576 works**.
+- **December 23, 2026** — Added **12 works**, including AutoRef from [PR #2](https://github.com/wkqdzkd/Awesome-Reliable-Self-Evolving-Agents/pull/2), nine preprints on self-improvement and reliability, and two Anthropic reports on AI R&D. This update brought the catalog to **576 works**.
 - **December 1, 2026** — Added **15 selected works from September–November 2026** on reliable self-improvement, evaluation, safety, and AI R&D acceleration. This update brought the catalog to **564 works**.
 - **September 11, 2026** — The survey is now available on **[Preprints.org](https://www.preprints.org/manuscript/202609.0913)**.
 - **August 11–12, 2026** — We announced the survey on **[Xiaohongshu](http://xhslink.cn/o/atfKcaQL3C)** (August 11) and **[X](https://x.com/TencentHunyuan/status/2087444616832594022?s=20)** (August 12).
@@ -84,7 +84,7 @@ Each transition is classified by the **deepest evolution target whose active sem
 
 | Level | Deepest active evolution target | Characteristic failure | Works |
 | --- | --- | --- | ---: |
-| [![L0-Output](https://img.shields.io/badge/L0-Output-57B36F?style=flat-square)](#l0-output-level-self-evolution) | Current output or task-local trajectory | Self-confirmation | 42 |
+| [![L0-Output](https://img.shields.io/badge/L0-Output-57B36F?style=flat-square)](#l0-output-level-self-evolution) | Current output or task-local trajectory | Self-confirmation | 43 |
 | [![L1-Model](https://img.shields.io/badge/L1-Model-00A8BD?style=flat-square)](#l1-model-level-self-evolution) | Trainable model or policy state | Model collapse | 138 |
 | [![L2-Scaffold](https://img.shields.io/badge/L2-Scaffold-2496E8?style=flat-square)](#l2-scaffold-level-self-evolution) | Scaffold | Scaffold overfitting | 260 |
 | [![L3-Improver](https://img.shields.io/badge/L3-Improver-7782DA?style=flat-square)](#l3-improver-level-self-evolution) | Improver | Metric capture | 24 |
@@ -110,7 +110,7 @@ Across all levels, reliable self-evolution depends on whether evaluation and ove
 
 This repository is a living companion to the survey, organized by its L0–L4
 taxonomy and reliability framework. The catalog contains the original **549
-manuscript-used works** and **27 subsequent additions**. Catalog updates may
+manuscript-used works** and **28 subsequent additions**. Catalog updates may
 precede manuscript revisions; the additions are not yet included in the current
 survey PDF. Papers labeled `arXiv` are preprints; official research reports are
 identified by their publishing organization.
@@ -121,10 +121,10 @@ identified by their publishing organization.
 
 <div id="toc"></div>
 <details open>
-<summary><strong>Browse 576 works by self-evolution level</strong></summary>
+<summary><strong>Browse 577 works by self-evolution level</strong></summary>
 
 - [📚 Surveys and Positioning](#surveys-and-positioning) `31`
-- [✍️ L0: Output-Level Self-Evolution](#l0-output-level-self-evolution) `42`
+- [✍️ L0: Output-Level Self-Evolution](#l0-output-level-self-evolution) `43`
 - [🧠 L1: Model-Level Self-Evolution](#l1-model-level-self-evolution) `138`
 - [🧰 L2: Scaffold-Level Self-Evolution](#l2-scaffold-level-self-evolution) `260`
 - [🔁 L3: Improver-Level Self-Evolution](#l3-improver-level-self-evolution) `24`
@@ -195,7 +195,7 @@ identified by their publishing organization.
 <em><b>Figure 3.</b> Reflection, exploration, and verification revise the current output while the underlying agent setup stays fixed, so independent tasks start fresh.</em>
 </div>
 
-**↪️ Jump to:** [Task-Local Boundary and Persistence (1)](#L0.definition) · [Iterative Revision (11)](#L0.iterative_revision) · [Search, Verification, and Acceptance (28)](#L0.search_verification) · [Reliability and the Persistence Limit (2)](#L0.reliability)
+**↪️ Jump to:** [Task-Local Boundary and Persistence (1)](#L0.definition) · [Iterative Revision (11)](#L0.iterative_revision) · [Search, Verification, and Acceptance (28)](#L0.search_verification) · [Reliability and the Persistence Limit (3)](#L0.reliability)
 
 <div id="L0.definition"></div>
 
@@ -256,6 +256,7 @@ identified by their publishing organization.
 
 ### Reliability and the Persistence Limit
 
+- **`arXiv 2026`** Ask the LLM Again or Ask Someone Else? How Repeated Failures of Large Language Models Change the Value of Human Review. [[paper](https://arxiv.org/abs/2612.32959)]
 - **`ICLR 2024`** Is Self-Repair a Silver Bullet for Code Generation? [[paper](https://openreview.net/forum?id=y0GJXRungR)]
 - **`ICLR 2024`** Large Language Models Cannot Self-Correct Reasoning Yet. [[paper](https://openreview.net/forum?id=IkmD3fKBPQ)]
 
