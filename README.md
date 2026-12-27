@@ -26,6 +26,7 @@
   <a href="https://wkqdzkd.github.io/Awesome-Reliable-Self-Evolving-Agents/">🚀 Project</a> &nbsp;•&nbsp;
   <a href="#why-this-list-is-different">🧭 Taxonomy</a> &nbsp;•&nbsp;
   <a href="#contents">🗂️ Browse</a> &nbsp;•&nbsp;
+  <a href="#citation">📌 Cite</a> &nbsp;•&nbsp;
   <a href="CONTRIBUTING.md">🤝 Contribute</a>
 </p>
 
@@ -57,7 +58,7 @@
 
 ## 📌 Citation
 
-If this survey is useful to your work, please cite it:
+If you use this survey or its paper catalog, please cite the [Preprints.org version](https://doi.org/10.20944/preprints202609.0913.v1).
 
 ```bibtex
 @article{wang2026diving,
@@ -66,9 +67,10 @@ If this survey is useful to your work, please cite it:
              Hongrui Jia and Zhisheng Zhong and Botao Ren and
              Yifei Chen and Songyang Zhang and Yongliang Shen and
              Jun Xiao and Yi Yang and Yueting Zhuang and Hehe Fan},
-  journal = {OpenReview.net},
+  journal = {Preprints},
   year    = {2026},
-  url     = {https://openreview.net/forum?id=CGO1hDTHNe}
+  doi     = {10.20944/preprints202609.0913.v1},
+  url     = {https://doi.org/10.20944/preprints202609.0913.v1}
 }
 ```
 

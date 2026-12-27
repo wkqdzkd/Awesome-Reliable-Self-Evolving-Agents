@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this survey or its paper catalog, please cite the Preprints.org version of the survey."
+title: "Awesome Reliable Self-Evolving Agents"
+authors:
+  - name: "Awesome Reliable Self-Evolving Agents contributors"
+repository-code: "https://github.com/wkqdzkd/Awesome-Reliable-Self-Evolving-Agents"
+url: "https://wkqdzkd.github.io/Awesome-Reliable-Self-Evolving-Agents/"
+preferred-citation:
+  type: article
+  title: "Diving into Reliable Self-Evolving Agents: A Survey"
+  authors:
+    - family-names: Wang
+      given-names: Kaiqi
+    - family-names: Hou
+      given-names: Wenjin
+    - family-names: Yan
+      given-names: Yuchen
+    - family-names: Jia
+      given-names: Hongrui
+    - family-names: Zhong
+      given-names: Zhisheng
+    - family-names: Ren
+      given-names: Botao
+    - family-names: Chen
+      given-names: Yifei
+    - family-names: Zhang
+      given-names: Songyang
+    - family-names: Shen
+      given-names: Yongliang
+    - family-names: Xiao
+      given-names: Jun
+    - family-names: Yang
+      given-names: Yi
+    - family-names: Zhuang
+      given-names: Yueting
+    - family-names: Fan
+      given-names: Hehe
+  journal: Preprints
+  year: 2026
+  doi: "10.20944/preprints202609.0913.v1"
+  url: "https://doi.org/10.20944/preprints202609.0913.v1"
