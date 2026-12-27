@@ -7,7 +7,7 @@
 <strong>A curated collection of research on <em>self-evolving agents</em>, advancing reliable AI self-improvement.</strong><br>
 
 <p align="center">
-  <a href="#paper-catalog"><img alt="Works" src="https://img.shields.io/badge/works-576-6C5CE7?style=flat-square"></a>
+  <a href="#paper-catalog"><img alt="Works" src="https://img.shields.io/badge/works-577-6C5CE7?style=flat-square"></a>
   <!--
   <a href="https://arxiv.org/abs/XXXX.XXXXX"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b?style=flat-square&logo=arxiv&logoColor=white"></a>
   <a href="https://huggingface.co/papers/"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=black"></a>
@@ -32,6 +32,8 @@
 </div>
 
 ## 🔥 What's New
+
+- **December 26, 2026** — Added one study on recursive collective intelligence; the catalog now contains **577 works**.
 
 - **December 23, 2026** — Added **12 works**, including AutoRef from [PR #2](https://github.com/wkqdzkd/Awesome-Reliable-Self-Evolving-Agents/pull/2), nine preprints on self-improvement and reliability, and two Anthropic reports on AI R&D. The catalog now contains **576 works**.
 - **December 1, 2026** — Added **15 selected works from September–November 2026** on reliable self-improvement, evaluation, safety, and AI R&D acceleration. This update brought the catalog to **564 works**.
@@ -85,7 +87,7 @@ Each transition is classified by the **deepest evolution target whose active sem
 | Level | Deepest active evolution target | Characteristic failure | Works |
 | --- | --- | --- | ---: |
 | [![L0-Output](https://img.shields.io/badge/L0-Output-57B36F?style=flat-square)](#l0-output-level-self-evolution) | Current output or task-local trajectory | Self-confirmation | 42 |
-| [![L1-Model](https://img.shields.io/badge/L1-Model-00A8BD?style=flat-square)](#l1-model-level-self-evolution) | Trainable model or policy state | Model collapse | 138 |
+| [![L1-Model](https://img.shields.io/badge/L1-Model-00A8BD?style=flat-square)](#l1-model-level-self-evolution) | Trainable model or policy state | Model collapse | 139 |
 | [![L2-Scaffold](https://img.shields.io/badge/L2-Scaffold-2496E8?style=flat-square)](#l2-scaffold-level-self-evolution) | Scaffold | Scaffold overfitting | 260 |
 | [![L3-Improver](https://img.shields.io/badge/L3-Improver-7782DA?style=flat-square)](#l3-improver-level-self-evolution) | Improver | Metric capture | 24 |
 | [![L4-Criterion](https://img.shields.io/badge/L4-Criterion-C65D97?style=flat-square)](#l4-criterion-level-self-evolution) | Criterion | Criterion drift | 30 |
@@ -110,7 +112,7 @@ Across all levels, reliable self-evolution depends on whether evaluation and ove
 
 This repository is a living companion to the survey, organized by its L0–L4
 taxonomy and reliability framework. The catalog contains the original **549
-manuscript-used works** and **27 subsequent additions**. Catalog updates may
+manuscript-used works** and **28 subsequent additions**. Catalog updates may
 precede manuscript revisions; the additions are not yet included in the current
 survey PDF. Papers labeled `arXiv` are preprints; official research reports are
 identified by their publishing organization.
@@ -121,11 +123,11 @@ identified by their publishing organization.
 
 <div id="toc"></div>
 <details open>
-<summary><strong>Browse 576 works by self-evolution level</strong></summary>
+<summary><strong>Browse 577 works by self-evolution level</strong></summary>
 
 - [📚 Surveys and Positioning](#surveys-and-positioning) `31`
 - [✍️ L0: Output-Level Self-Evolution](#l0-output-level-self-evolution) `42`
-- [🧠 L1: Model-Level Self-Evolution](#l1-model-level-self-evolution) `138`
+- [🧠 L1: Model-Level Self-Evolution](#l1-model-level-self-evolution) `139`
 - [🧰 L2: Scaffold-Level Self-Evolution](#l2-scaffold-level-self-evolution) `260`
 - [🔁 L3: Improver-Level Self-Evolution](#l3-improver-level-self-evolution) `24`
 - [🎯 L4: Criterion-Level Self-Evolution](#l4-criterion-level-self-evolution) `30`
@@ -273,7 +275,7 @@ identified by their publishing organization.
 <em><b>Figure 4.</b> The three training relations, read left to right as the party emitting the training signal moves further from the trainee and the signal becomes harder to fabricate.</em>
 </div>
 
-**↪️ Jump to:** [Single-Model Self-Training (51)](#L1.self_training) · [Competitive Self-Play (41)](#L1.self_play) · [Cooperative Co-Evolution (35)](#L1.co_evolution) · [Reliability and the Fixed-Scaffold Limit (11)](#L1.reliability)
+**↪️ Jump to:** [Single-Model Self-Training (51)](#L1.self_training) · [Competitive Self-Play (41)](#L1.self_play) · [Cooperative Co-Evolution (36)](#L1.co_evolution) · [Reliability and the Fixed-Scaffold Limit (11)](#L1.reliability)
 
 <div id="L1.self_training"></div>
 
@@ -397,6 +399,7 @@ identified by their publishing organization.
 - **`arXiv 2026`** Interactive Critique-Revision Training for Reliable Structured LLM Generation. [[paper](https://arxiv.org/abs/2605.08327)]
 - **`LREC 2026 Workshop`** Learning to Negotiate: Multi-Agent Deliberation for Collective Value Alignment in LLMs. [[paper](https://arxiv.org/abs/2603.10476)]
 - **`ACL 2026`** MAESTRO: Meta-learning Adaptive Estimation of Scalarization Trade-offs for Reward Optimization. [[paper](https://arxiv.org/abs/2601.07208)] [[code](https://github.com/zy125413/MAESTRO)]
+- **`arXiv 2026`** Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups. [[paper](https://arxiv.org/abs/2612.15369)] [[code](https://github.com/dgtql/rci-learning-to-share)]
 - **`arXiv 2026`** Measure Twice, Click Once: Measure Twice, Click Once: Co-evolving Proposer and Visual Critic via Reinforcement Learning for GUI Grounding. [[paper](https://arxiv.org/abs/2604.21268)]
 - **`arXiv 2026`** OPD-Evolver: Cultivating Holistic Agent Evolver via On-Policy Distillation. [[paper](https://arxiv.org/abs/2606.17628)] [[code](https://github.com/bingreeky/opd-evolver)]
 - **`arXiv 2026`** PopuLoRA: PopuLoRA: Co-Evolving LLM Populations for Reasoning Self-Play. [[paper](https://arxiv.org/abs/2605.16727)]
