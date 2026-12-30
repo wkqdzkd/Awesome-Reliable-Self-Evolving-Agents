@@ -7,7 +7,7 @@
 <strong>A curated collection of research on <em>self-evolving agents</em>, advancing reliable AI self-improvement.</strong><br>
 
 <p align="center">
-  <a href="#paper-catalog"><img alt="Works" src="https://img.shields.io/badge/works-579-6C5CE7?style=flat-square"></a>
+  <a href="#paper-catalog"><img alt="Works" src="https://img.shields.io/badge/works-580-6C5CE7?style=flat-square"></a>
   <!--
   <a href="https://arxiv.org/abs/XXXX.XXXXX"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b?style=flat-square&logo=arxiv&logoColor=white"></a>
   <a href="https://huggingface.co/papers/"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=black"></a>
@@ -34,7 +34,7 @@
 
 ## 🔥 What's New
 
-- **December 30, 2026** — Added [Video-EMem](https://github.com/wkqdzkd/Awesome-Reliable-Self-Evolving-Agents/pull/3), [EvoPrivacy](https://github.com/wkqdzkd/Awesome-Reliable-Self-Evolving-Agents/pull/5), and [Learning to Share](https://github.com/wkqdzkd/Awesome-Reliable-Self-Evolving-Agents/pull/9). The catalog now contains **579 works**.
+- **December 30, 2026** — Added [Video-EMem](https://github.com/wkqdzkd/Awesome-Reliable-Self-Evolving-Agents/pull/3), [EvoPrivacy](https://github.com/wkqdzkd/Awesome-Reliable-Self-Evolving-Agents/pull/5), [Learning to Share](https://github.com/wkqdzkd/Awesome-Reliable-Self-Evolving-Agents/pull/9), and [HarnessDev](https://github.com/wkqdzkd/Awesome-Reliable-Self-Evolving-Agents/pull/8). The catalog now contains **580 works**.
 - **December 23, 2026** — Added **12 works**, including AutoRef from [PR #2](https://github.com/wkqdzkd/Awesome-Reliable-Self-Evolving-Agents/pull/2), nine preprints on self-improvement and reliability, and two Anthropic reports on AI R&D. This update brought the catalog to **576 works**.
 - **December 1, 2026** — Added **15 selected works from September–November 2026** on reliable self-improvement, evaluation, safety, and AI R&D acceleration. This update brought the catalog to **564 works**.
 - **September 11, 2026** — The survey is now available on **[Preprints.org](https://www.preprints.org/manuscript/202609.0913)**.
@@ -113,7 +113,7 @@ Across all levels, reliable self-evolution depends on whether evaluation and ove
 
 This repository is a living companion to the survey, organized by its L0–L4
 taxonomy and reliability framework. The catalog contains the original **549
-manuscript-used works** and **30 subsequent additions**. Catalog updates may
+manuscript-used works** and **31 subsequent additions**. Catalog updates may
 precede manuscript revisions; the additions are not yet included in the current
 survey PDF. Papers labeled `arXiv` are preprints; official research reports are
 identified by their publishing organization.
@@ -124,7 +124,7 @@ identified by their publishing organization.
 
 <div id="toc"></div>
 <details open>
-<summary><strong>Browse 579 works by self-evolution level</strong></summary>
+<summary><strong>Browse 580 works by self-evolution level</strong></summary>
 
 - [📚 Surveys and Positioning](#surveys-and-positioning) `31`
 - [✍️ L0: Output-Level Self-Evolution](#l0-output-level-self-evolution) `42`
@@ -133,7 +133,7 @@ identified by their publishing organization.
 - [🔁 L3: Improver-Level Self-Evolution](#l3-improver-level-self-evolution) `24`
 - [🎯 L4: Criterion-Level Self-Evolution](#l4-criterion-level-self-evolution) `30`
 - [🛡️ Cross-Level Reliability: Evidence, Acceptance, and Control](#cross-level-reliability-evidence-acceptance-and-control) `19`
-- [🚀 Open Problems and Outlook](#open-problems-and-outlook) `33`
+- [🚀 Open Problems and Outlook](#open-problems-and-outlook) `34`
 - [⚖️ License](#license)
 
 </details>
@@ -918,7 +918,7 @@ identified by their publishing organization.
 <em><b>Figure 8.</b> Across executable engineering, persistent digital agents, scientific discovery, and embodied or high-stakes systems, the available evidence ranges from executable checks to expert review and backtests. Wider deployment requires staged evaluation against a declared external target.</em>
 </div>
 
-**↪️ Jump to:** [Evolution: Capability Growth and Learning Over Time (2)](#open_problems.evolution) · [Evaluation: Longitudinal Measurement and Adaptive Auditing (24)](#open_problems.evaluation) · [Applications: From Updates to Deployment (5)](#open_problems.applications) · [Governance: Goal Preservation and Scalable Oversight (2)](#open_problems.governance)
+**↪️ Jump to:** [Evolution: Capability Growth and Learning Over Time (2)](#open_problems.evolution) · [Evaluation: Longitudinal Measurement and Adaptive Auditing (25)](#open_problems.evaluation) · [Applications: From Updates to Deployment (5)](#open_problems.applications) · [Governance: Goal Preservation and Scalable Oversight (2)](#open_problems.governance)
 
 <div id="open_problems.evolution"></div>
 
@@ -933,6 +933,7 @@ identified by their publishing organization.
 
 - **`arXiv 2026`** RSI4S-Bench: Benchmarking Recursive Self-Improvement for Science. [[paper](https://arxiv.org/abs/2612.10785)] [[code](https://github.com/PKU-YuanGroup/RSI4S)]
 - **`arXiv 2026`** EvalResearchBench: Can AI Agents Build Their Own Feedback for Recursive Self-Improvement? [[paper](https://arxiv.org/abs/2610.04184)] [[framework](https://github.com/Mercury7353/self-evaluation-bench)] [[project](https://mercury7353.github.io/self-evaluation-bench/)]
+- **`arXiv 2026`** HarnessDev: Can LLMs Create and Evolve Their Own Agent Harness? [[paper](https://arxiv.org/abs/2609.01437)] [[project](https://self-developing-agents.github.io/)]
 - **`arXiv 2026`** Agent2 RL-Bench: Can LLM Agents Engineer Agentic RL Post-Training? [[paper](https://arxiv.org/abs/2604.10547)]
 - **`ACL 2026 Findings`** AgenticEval: AgenticEval: Toward Agentic and Self-Evolving Safety Evaluation of Large Language Models. [[paper](https://arxiv.org/abs/2509.26100)]
 - **`arXiv 2026`** BenchTrace: BenchTrace: A Benchmark for Testing Reflection Ability and Controlled Evolution in LLM Agents. [[paper](https://arxiv.org/abs/2605.29225)] [[code](https://github.com/Alab-NII/BenchTrace)]
