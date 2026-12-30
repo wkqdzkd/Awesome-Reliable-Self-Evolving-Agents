@@ -7,7 +7,7 @@
 <strong>A curated collection of research on <em>self-evolving agents</em>, advancing reliable AI self-improvement.</strong><br>
 
 <p align="center">
-  <a href="#paper-catalog"><img alt="Works" src="https://img.shields.io/badge/works-577-6C5CE7?style=flat-square"></a>
+  <a href="#paper-catalog"><img alt="Works" src="https://img.shields.io/badge/works-578-6C5CE7?style=flat-square"></a>
   <!--
   <a href="https://arxiv.org/abs/XXXX.XXXXX"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b?style=flat-square&logo=arxiv&logoColor=white"></a>
   <a href="https://huggingface.co/papers/"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=black"></a>
@@ -34,7 +34,7 @@
 
 ## 🔥 What's New
 
-- **December 30, 2026** — Added [Video-EMem](https://github.com/wkqdzkd/Awesome-Reliable-Self-Evolving-Agents/pull/3). The catalog now contains **577 works**.
+- **December 30, 2026** — Added [Video-EMem](https://github.com/wkqdzkd/Awesome-Reliable-Self-Evolving-Agents/pull/3) and [EvoPrivacy](https://github.com/wkqdzkd/Awesome-Reliable-Self-Evolving-Agents/pull/5). The catalog now contains **578 works**.
 - **December 23, 2026** — Added **12 works**, including AutoRef from [PR #2](https://github.com/wkqdzkd/Awesome-Reliable-Self-Evolving-Agents/pull/2), nine preprints on self-improvement and reliability, and two Anthropic reports on AI R&D. This update brought the catalog to **576 works**.
 - **December 1, 2026** — Added **15 selected works from September–November 2026** on reliable self-improvement, evaluation, safety, and AI R&D acceleration. This update brought the catalog to **564 works**.
 - **September 11, 2026** — The survey is now available on **[Preprints.org](https://www.preprints.org/manuscript/202609.0913)**.
@@ -113,7 +113,7 @@ Across all levels, reliable self-evolution depends on whether evaluation and ove
 
 This repository is a living companion to the survey, organized by its L0–L4
 taxonomy and reliability framework. The catalog contains the original **549
-manuscript-used works** and **28 subsequent additions**. Catalog updates may
+manuscript-used works** and **29 subsequent additions**. Catalog updates may
 precede manuscript revisions; the additions are not yet included in the current
 survey PDF. Papers labeled `arXiv` are preprints; official research reports are
 identified by their publishing organization.
@@ -124,7 +124,7 @@ identified by their publishing organization.
 
 <div id="toc"></div>
 <details open>
-<summary><strong>Browse 577 works by self-evolution level</strong></summary>
+<summary><strong>Browse 578 works by self-evolution level</strong></summary>
 
 - [📚 Surveys and Positioning](#surveys-and-positioning) `31`
 - [✍️ L0: Output-Level Self-Evolution](#l0-output-level-self-evolution) `42`
@@ -132,7 +132,7 @@ identified by their publishing organization.
 - [🧰 L2: Scaffold-Level Self-Evolution](#l2-scaffold-level-self-evolution) `261`
 - [🔁 L3: Improver-Level Self-Evolution](#l3-improver-level-self-evolution) `24`
 - [🎯 L4: Criterion-Level Self-Evolution](#l4-criterion-level-self-evolution) `30`
-- [🛡️ Cross-Level Reliability: Evidence, Acceptance, and Control](#cross-level-reliability-evidence-acceptance-and-control) `18`
+- [🛡️ Cross-Level Reliability: Evidence, Acceptance, and Control](#cross-level-reliability-evidence-acceptance-and-control) `19`
 - [🚀 Open Problems and Outlook](#open-problems-and-outlook) `33`
 - [⚖️ License](#license)
 
@@ -867,7 +867,7 @@ identified by their publishing organization.
 <em><b>Figure 7.</b> Each step is a deeper evolution target, and each card pairs it with the external audit and the control that a claim at that depth requires. The rise of the steps is self-evolution depth, not capability or reliability.</em>
 </div>
 
-**↪️ Jump to:** [External Audit Across Self-Evolution Levels (7)](#cross_level.external_audit) · [Level-Specific Audit Failures and Evaluation Horizons (8)](#cross_level.failure_modes) · [Preserving Audit Independence Under Compromise (3)](#cross_level.audit_independence)
+**↪️ Jump to:** [External Audit Across Self-Evolution Levels (7)](#cross_level.external_audit) · [Level-Specific Audit Failures and Evaluation Horizons (9)](#cross_level.failure_modes) · [Preserving Audit Independence Under Compromise (3)](#cross_level.audit_independence)
 
 <div id="cross_level.external_audit"></div>
 
@@ -885,6 +885,7 @@ identified by their publishing organization.
 
 ### Level-Specific Audit Failures and Evaluation Horizons
 
+- **`arXiv 2026`** Learned Behavior as Ambient Authority: Confining Cross-Context Disclosure Drift in Self-Evolving LLM Agents. [[paper](https://arxiv.org/abs/2612.07857)] [[code](https://github.com/yagobski/EvoPrivacy)]
 - **`arXiv 2026`** Keep or Roll Back? Out-of-Loop Judges for Self-Improving VLA and End-to-End Embodied Policies. [[paper](https://arxiv.org/abs/2611.33794)] [[code](https://github.com/zilin-huang/SealedLoop)] [[project](https://zilin-huang.github.io/SealedLoop/)]
 - **`arXiv 2026`** Blind to What They Can Fix: A Detection Gap in Self-Improving Agents. [[paper](https://arxiv.org/abs/2611.29807)]
 - **`arXiv 2026`** The Resolution Hypothesis: Agent Evolution's Key Is Identifying Improvements. [[paper](https://arxiv.org/abs/2611.23068)] [[project](https://lineshogan.github.io/resolution-hypothesis/)]
