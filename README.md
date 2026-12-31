@@ -59,19 +59,18 @@
 
 ## 📌 Citation
 
-If you use this survey or its paper catalog, please cite the [Preprints.org version](https://doi.org/10.20944/preprints202609.0913.v1).
+If you use this survey or its paper catalog, please cite the Preprints.org version below. [Read the paper (PDF)](https://wkqdzkd.github.io/Awesome-Reliable-Self-Evolving-Agents/Diving_into_Reliable_Self-Evolving_Agents_A_Survey.pdf)
 
 ```bibtex
 @article{wang2026diving,
   title   = {Diving into Reliable Self-Evolving Agents: A Survey},
-  author  = {Kaiqi Wang and Wenjin Hou and Yuchen Yan and
-             Hongrui Jia and Zhisheng Zhong and Botao Ren and
-             Yifei Chen and Songyang Zhang and Yongliang Shen and
-             Jun Xiao and Yi Yang and Yueting Zhuang and Hehe Fan},
-  journal = {Preprints},
+  author  = {Wang, Kaiqi and Hou, Wenjin and Yan, Yuchen and
+             Jia, Hongrui and Zhong, Zhisheng and Ren, Botao and
+             Chen, Yifei and Zhang, Songyang and Shen, Yongliang and
+             Xiao, Jun and Yang, Yi and Zhuang, Yueting and Fan, Hehe},
+  journal = {Preprints.org preprint 202609.0913},
   year    = {2026},
-  doi     = {10.20944/preprints202609.0913.v1},
-  url     = {https://doi.org/10.20944/preprints202609.0913.v1}
+  doi     = {10.20944/preprints202609.0913.v1}
 }
 ```
 
