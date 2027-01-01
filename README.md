@@ -7,7 +7,7 @@
 <strong>A curated collection of research on <em>self-evolving agents</em>, advancing reliable AI self-improvement.</strong><br>
 
 <p align="center">
-  <a href="#paper-catalog"><img alt="Works" src="https://img.shields.io/badge/works-580-6C5CE7?style=flat-square"></a>
+  <a href="#paper-catalog"><img alt="Works" src="https://img.shields.io/badge/works-582-6C5CE7?style=flat-square"></a>
   <!--
   <a href="https://arxiv.org/abs/XXXX.XXXXX"><img alt="arXiv" src="https://img.shields.io/badge/arXiv-XXXX.XXXXX-b31b1b?style=flat-square&logo=arxiv&logoColor=white"></a>
   <a href="https://huggingface.co/papers/"><img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-Paper-FFD21E?style=flat-square&logo=huggingface&logoColor=black"></a>
@@ -88,7 +88,7 @@ Each transition is classified by the **deepest evolution target whose active sem
 | --- | --- | --- | ---: |
 | [![L0-Output](https://img.shields.io/badge/L0-Output-57B36F?style=flat-square)](#l0-output-level-self-evolution) | Current output or task-local trajectory | Self-confirmation | 42 |
 | [![L1-Model](https://img.shields.io/badge/L1-Model-00A8BD?style=flat-square)](#l1-model-level-self-evolution) | Trainable model or policy state | Model collapse | 139 |
-| [![L2-Scaffold](https://img.shields.io/badge/L2-Scaffold-2496E8?style=flat-square)](#l2-scaffold-level-self-evolution) | Scaffold | Scaffold overfitting | 261 |
+| [![L2-Scaffold](https://img.shields.io/badge/L2-Scaffold-2496E8?style=flat-square)](#l2-scaffold-level-self-evolution) | Scaffold | Scaffold overfitting | 263 |
 | [![L3-Improver](https://img.shields.io/badge/L3-Improver-7782DA?style=flat-square)](#l3-improver-level-self-evolution) | Improver | Metric capture | 24 |
 | [![L4-Criterion](https://img.shields.io/badge/L4-Criterion-C65D97?style=flat-square)](#l4-criterion-level-self-evolution) | Criterion | Criterion drift | 30 |
 
@@ -112,7 +112,7 @@ Across all levels, reliable self-evolution depends on whether evaluation and ove
 
 This repository is a living companion to the survey, organized by its L0–L4
 taxonomy and reliability framework. The catalog contains the original **549
-manuscript-used works** and **31 subsequent additions**. Catalog updates may
+manuscript-used works** and **33 subsequent additions**. Catalog updates may
 precede manuscript revisions; the additions are not yet included in the current
 survey PDF. Papers labeled `arXiv` are preprints; official research reports are
 identified by their publishing organization.
@@ -123,12 +123,12 @@ identified by their publishing organization.
 
 <div id="toc"></div>
 <details open>
-<summary><strong>Browse 580 works by self-evolution level</strong></summary>
+<summary><strong>Browse 582 works by self-evolution level</strong></summary>
 
 - [📚 Surveys and Positioning](#surveys-and-positioning) `31`
 - [✍️ L0: Output-Level Self-Evolution](#l0-output-level-self-evolution) `42`
 - [🧠 L1: Model-Level Self-Evolution](#l1-model-level-self-evolution) `139`
-- [🧰 L2: Scaffold-Level Self-Evolution](#l2-scaffold-level-self-evolution) `261`
+- [🧰 L2: Scaffold-Level Self-Evolution](#l2-scaffold-level-self-evolution) `263`
 - [🔁 L3: Improver-Level Self-Evolution](#l3-improver-level-self-evolution) `24`
 - [🎯 L4: Criterion-Level Self-Evolution](#l4-criterion-level-self-evolution) `30`
 - [🛡️ Cross-Level Reliability: Evidence, Acceptance, and Control](#cross-level-reliability-evidence-acceptance-and-control) `19`
@@ -450,7 +450,7 @@ identified by their publishing organization.
 <em><b>Figure 5.</b> The widening scaffold scope, from a single prompt or code artifact out to the runtime harness that encloses them all. Each wider region presupposes the narrower objects it organizes, while the improver and criterion stay fixed.</em>
 </div>
 
-**↪️ Jump to:** [Definition and the Scaffold Boundary (4)](#L2.definition) · [Prompts and Programs (17)](#L2.prompts_programs) · [Architecture and Workflows (77)](#L2.architecture_workflows) · [Skills and Experience (106)](#L2.skills_experience) · [Memory and Retrieval (32)](#L2.memory_retrieval) · [Runtime Harness (15)](#L2.runtime_harness) · [Reliability and the Fixed-Improver Limit (10)](#L2.reliability)
+**↪️ Jump to:** [Definition and the Scaffold Boundary (4)](#L2.definition) · [Prompts and Programs (18)](#L2.prompts_programs) · [Architecture and Workflows (77)](#L2.architecture_workflows) · [Skills and Experience (106)](#L2.skills_experience) · [Memory and Retrieval (33)](#L2.memory_retrieval) · [Runtime Harness (15)](#L2.runtime_harness) · [Reliability and the Fixed-Improver Limit (10)](#L2.reliability)
 
 <div id="L2.definition"></div>
 
@@ -482,6 +482,7 @@ identified by their publishing organization.
 - **`SEAMS 2026`** SelfEvolve: Software Self-Extension with SelfEvolve: an Agentic Architecture for Runtime Code Generation. [[paper](https://arxiv.org/abs/2604.16314)]
 - **`arXiv 2026`** SHARP: SHARP: A Self-Evolving Human-Auditable Rubric Policy for Financial Trading Agents. [[paper](https://arxiv.org/abs/2605.06822)]
 - **`ICML 2025 Workshop`** Game-Playing via Generative Code Optimization: Learning Game-Playing Agents with Generative Code Optimization. [[paper](https://arxiv.org/abs/2508.19506)] [[code](https://github.com/ameliakuang/LLM-Game-Playing-Agents)]
+- **`EMNLP 2025`** PersonaEvolve: Implicit Behavioral Alignment of Language Agents in High-Stakes Crowd Simulations. [[paper](https://arxiv.org/abs/2509.16457)] [[code](https://github.com/HATS-ICT/PersonaEvolve)] [[project](https://hats-ict.github.io/peba-asi/)]
 
 <div id="L2.architecture_workflows"></div>
 
@@ -694,6 +695,7 @@ identified by their publishing organization.
 - **`arXiv 2026`** MemSkill: Learning and Evolving Memory Skills for Self-Evolving Agents. [[paper](https://arxiv.org/abs/2602.02474)] [[code](https://github.com/ViktorAxelsen/MemSkill)]
 - **`ACL 2026`** Mem²Evolve: Mem2Evolve: Towards Self-Evolving Agents via Co-Evolutionary Capability Expansion and Experience Distillation. [[paper](https://arxiv.org/abs/2604.10923)] [[project](https://buaa-irip-llm.github.io/Mem2Evolve)]
 - **`arXiv 2026`** MetaMem: Evolving Meta-Memory for Knowledge Utilization through Self-Reflective Symbolic Optimization. [[paper](https://arxiv.org/abs/2602.11182)] [[code](https://github.com/OpenBMB/MetaMem)]
+- **`arXiv 2026`** MixUA: Who Remembers What? Multi-Granularity Memory Extraction for Multi-User, Multi-Agent Interaction. [[paper](https://arxiv.org/abs/2611.10439)]
 - **`arXiv 2026`** PRIME: PRIME: Training Free Proactive Reasoning via Iterative Memory Evolution for User-Centric Agent. [[paper](https://arxiv.org/abs/2604.07645)]
 - **`ICLR 2026`** ReasoningBank: Scaling Agent Self-Evolving with Reasoning Memory. [[paper](https://arxiv.org/abs/2509.25140)] [[code](https://github.com/google-research/reasoning-bank)]
 - **`ACL 2026 Findings`** ReMe: Remember Me, Refine Me: A Dynamic Procedural Memory Framework for Experience-Driven Agent Evolution. [[paper](https://arxiv.org/abs/2512.10696)] [[code](https://github.com/agentscope-ai/ReMe)]
